@@ -148,11 +148,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-11-28"
+    },
+    "hackathon:https://innovate-for-impact-32265.devpost.com/": {
+      "title": "Innovate for Impact",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-11-29"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-11-28",
+    "hackathon": "2026-11-29",
     "intern": "2026-11-26"
   }
 }
