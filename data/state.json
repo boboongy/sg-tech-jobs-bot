@@ -154,11 +154,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-11-29"
+    },
+    "hackathon:https://ecwoc.devpost.com/": {
+      "title": "Global Open source competition (Elite Coders Winter of Code)",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-11-30"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-11-29",
+    "hackathon": "2026-11-30",
     "intern": "2026-11-26"
   }
 }
