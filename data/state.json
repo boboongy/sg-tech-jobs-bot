@@ -166,11 +166,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-01"
+    },
+    "hackathon:https://twilio.devpost.com/": {
+      "title": "Twilio Voice AI Hackathon",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-02"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-01",
+    "hackathon": "2026-12-02",
     "intern": "2026-11-26"
   }
 }
