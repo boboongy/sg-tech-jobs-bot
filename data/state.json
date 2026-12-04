@@ -172,11 +172,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-02"
+    },
+    "hackathon:https://stem-for-tomorrow.devpost.com/": {
+      "title": "STEM For Tomorrow",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-04"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-02",
+    "hackathon": "2026-12-04",
     "intern": "2026-11-26"
   }
 }
