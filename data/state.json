@@ -178,11 +178,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-04"
+    },
+    "hackathon:https://biodiscovery.devpost.com/": {
+      "title": "BioDiscovery: Exploring the Science of Life",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-05"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-04",
+    "hackathon": "2026-12-05",
     "intern": "2026-11-26"
   }
 }
