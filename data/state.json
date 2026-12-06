@@ -184,11 +184,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-05"
+    },
+    "hackathon:https://neuro-quest.devpost.com/": {
+      "title": "NeuroQuest - Exploring the Science of the Mind",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-06"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-05",
+    "hackathon": "2026-12-06",
     "intern": "2026-11-26"
   }
 }
