@@ -190,11 +190,16 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-06"
+    },
+    "https://www.mycareersfuture.gov.sg/job/information-technology/sales-internship-fpt-asia-pacific-b5020ff16bf7c036c17fce92842c6adc": {
+      "title": "Sales Internship",
+      "type": "intern",
+      "date": "2026-12-07"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
     "hackathon": "2026-12-06",
-    "intern": "2026-11-26"
+    "intern": "2026-12-07"
   }
 }
