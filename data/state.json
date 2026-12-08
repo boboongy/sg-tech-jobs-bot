@@ -195,11 +195,17 @@
       "title": "Sales Internship",
       "type": "intern",
       "date": "2026-12-07"
+    },
+    "hackathon:https://codeathon-27.devpost.com/": {
+      "title": "Codeathon '27",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-08"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-06",
+    "hackathon": "2026-12-08",
     "intern": "2026-12-07"
   }
 }
