@@ -201,11 +201,16 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-08"
+    },
+    "https://www.mycareersfuture.gov.sg/job/information-technology/project-administrator-intern-aleph-c2d910764fb622303bdc77fe39ffeb18": {
+      "title": "Project Administrator Intern",
+      "type": "intern",
+      "date": "2026-12-09"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
     "hackathon": "2026-12-08",
-    "intern": "2026-12-07"
+    "intern": "2026-12-09"
   }
 }
