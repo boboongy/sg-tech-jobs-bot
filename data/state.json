@@ -206,11 +206,17 @@
       "title": "Project Administrator Intern",
       "type": "intern",
       "date": "2026-12-09"
+    },
+    "hackathon:https://smart-infrastructure.devpost.com/": {
+      "title": "Smart Infrastructure",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-10"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-08",
+    "hackathon": "2026-12-10",
     "intern": "2026-12-09"
   }
 }
