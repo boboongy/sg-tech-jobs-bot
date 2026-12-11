@@ -212,11 +212,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-10"
+    },
+    "hackathon:https://future-materials.devpost.com/": {
+      "title": "Future Materials",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-11"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-10",
+    "hackathon": "2026-12-11",
     "intern": "2026-12-09"
   }
 }
