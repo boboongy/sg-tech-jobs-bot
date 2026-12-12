@@ -218,11 +218,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-11"
+    },
+    "hackathon:https://computational-science.devpost.com/": {
+      "title": "Computational Science Challenge",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-12"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-11",
+    "hackathon": "2026-12-12",
     "intern": "2026-12-09"
   }
 }
