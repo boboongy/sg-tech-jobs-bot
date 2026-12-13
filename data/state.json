@@ -224,11 +224,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-12"
+    },
+    "hackathon:https://neuroai-hackathon.devpost.com/": {
+      "title": "NeuroAI Hackathon",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-13"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-12",
+    "hackathon": "2026-12-13",
     "intern": "2026-12-09"
   }
 }
