@@ -230,11 +230,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-13"
+    },
+    "hackathon:https://constructed-2026.devpost.com/": {
+      "title": "ConstructEd 2026",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-14"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-13",
+    "hackathon": "2026-12-14",
     "intern": "2026-12-09"
   }
 }
