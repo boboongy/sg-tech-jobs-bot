@@ -236,11 +236,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-14"
+    },
+    "hackathon:https://csai-research-winter-26.devpost.com/": {
+      "title": "CSAI RESEARCH | WINTER 26",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-15"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-14",
+    "hackathon": "2026-12-15",
     "intern": "2026-12-09"
   }
 }
