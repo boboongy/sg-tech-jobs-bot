@@ -248,11 +248,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-16"
+    },
+    "hackathon:https://ai-in-finance-investing.devpost.com/": {
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-17"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-16",
+    "hackathon": "2026-12-17",
     "intern": "2026-12-09"
   }
 }
