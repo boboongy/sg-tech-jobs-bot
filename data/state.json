@@ -254,11 +254,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-17"
+    },
+    "hackathon:https://agentra-2k26.devpost.com/": {
+      "title": "AGENTRA 2K26",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-18"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-17",
+    "hackathon": "2026-12-18",
     "intern": "2026-12-09"
   }
 }
