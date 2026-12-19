@@ -260,11 +260,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-18"
+    },
+    "hackathon:https://nebiusaibuilderhackathon.devpost.com/": {
+      "title": "Nebius AI Builder Hackathon",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-19"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-18",
+    "hackathon": "2026-12-19",
     "intern": "2026-12-09"
   }
 }
