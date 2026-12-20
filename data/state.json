@@ -266,11 +266,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-19"
+    },
+    "hackathon:https://aqxanalyticsfive.devpost.com/": {
+      "title": "AQX Sports Analytics Data Bowl 5.0",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-20"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-19",
+    "hackathon": "2026-12-20",
     "intern": "2026-12-09"
   }
 }
