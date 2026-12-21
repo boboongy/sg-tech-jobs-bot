@@ -272,11 +272,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-20"
+    },
+    "hackathon:https://codethecure-winter-hackathon.devpost.com/": {
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-21"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-20",
+    "hackathon": "2026-12-21",
     "intern": "2026-12-09"
   }
 }
