@@ -284,11 +284,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-22"
+    },
+    "hackathon:https://learn-specs.devpost.com/": {
+      "title": "Learn AR with SPECS",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-23"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-22",
+    "hackathon": "2026-12-23",
     "intern": "2026-12-09"
   }
 }
