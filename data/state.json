@@ -290,11 +290,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-23"
+    },
+    "hackathon:https://nus-fintech-summit-2027.devpost.com/": {
+      "title": "NUS FinTech Summit 2027",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-24"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-23",
+    "hackathon": "2026-12-24",
     "intern": "2026-12-09"
   }
 }
