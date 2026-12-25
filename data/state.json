@@ -296,11 +296,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-24"
+    },
+    "hackathon:https://12-days-of-ai.devpost.com/": {
+      "title": "12 days of AI",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-25"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-24",
+    "hackathon": "2026-12-25",
     "intern": "2026-12-09"
   }
 }
