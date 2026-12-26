@@ -302,11 +302,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-25"
+    },
+    "hackathon:https://hackthefashion-global-26.devpost.com/": {
+      "title": "HackTheFashion Global'26",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-26"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-25",
+    "hackathon": "2026-12-26",
     "intern": "2026-12-09"
   }
 }
