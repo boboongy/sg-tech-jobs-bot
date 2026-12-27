@@ -308,11 +308,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-26"
+    },
+    "hackathon:https://phystech2027.devpost.com/": {
+      "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-27"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-26",
+    "hackathon": "2026-12-27",
     "intern": "2026-12-09"
   }
 }
