@@ -314,11 +314,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-27"
+    },
+    "hackathon:https://hackrise-26.devpost.com/": {
+      "title": "HACKRISE'26 ",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-28"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-27",
+    "hackathon": "2026-12-28",
     "intern": "2026-12-09"
   }
 }
