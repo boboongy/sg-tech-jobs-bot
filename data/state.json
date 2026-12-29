@@ -320,11 +320,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-28"
+    },
+    "hackathon:https://hackout-branchout.devpost.com/": {
+      "title": "HackOut! 2027",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-29"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-28",
+    "hackathon": "2026-12-29",
     "intern": "2026-12-09"
   }
 }
