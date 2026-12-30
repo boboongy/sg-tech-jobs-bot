@@ -326,11 +326,16 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-29"
+    },
+    "https://www.mycareersfuture.gov.sg/job/information-technology/phd-research-intern-autonomous-systems-physical-ai-research-nvidia-singapore-development-ce30254dd7dd0e3786020c21a830b6c4": {
+      "title": "PhD Research Intern, Autonomous Systems and Physical AI Research",
+      "type": "intern",
+      "date": "2026-12-30"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
     "hackathon": "2026-12-29",
-    "intern": "2026-12-09"
+    "intern": "2026-12-30"
   }
 }
