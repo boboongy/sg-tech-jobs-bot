@@ -331,11 +331,17 @@
       "title": "PhD Research Intern, Autonomous Systems and Physical AI Research",
       "type": "intern",
       "date": "2026-12-30"
+    },
+    "hackathon:https://cosmohacks.devpost.com/": {
+      "title": "Cosmo Hacks 2026",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2026-12-31"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-29",
+    "hackathon": "2026-12-31",
     "intern": "2026-12-30"
   }
 }
