@@ -337,11 +337,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2026-12-31"
+    },
+    "hackathon:https://uec-buildfest.devpost.com/": {
+      "title": "UEC BuildFest",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2027-01-01"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2026-12-31",
+    "hackathon": "2027-01-01",
     "intern": "2026-12-30"
   }
 }
