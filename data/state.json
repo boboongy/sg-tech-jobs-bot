@@ -343,11 +343,17 @@
       "type": "hackathon",
       "source": "devpost",
       "date": "2027-01-01"
+    },
+    "hackathon:https://csc-kickstartathon.devpost.com/": {
+      "title": "CSC Kickstartathon",
+      "type": "hackathon",
+      "source": "devpost",
+      "date": "2027-01-02"
     }
   },
   "daily_lock": {
     "main": "2026-11-13",
-    "hackathon": "2027-01-01",
+    "hackathon": "2027-01-02",
     "intern": "2026-12-30"
   }
 }
